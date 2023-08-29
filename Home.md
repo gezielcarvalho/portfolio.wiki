@@ -1,6 +1,8 @@
-# Welcome to SabreSoftware, Your Agile Software House
+I wrote the documentation for Sabre Software to demonstrate my projects and talents. The projects depicted here are fictitious, based on genuine projects and academic assignments completed by me during my career. 
 
-At SabreSoftware, we're not just a software development company; we're your partners in innovation. With our headquarters nestled in the heart of Kitchener, Ontario, Canada, we've spread our wings far and wide, assembling a diverse team of remote collaborators from every corner of the globe. Our digital nomads are united by a common passion for creating cutting-edge software solutions that empower businesses and transform ideas into reality.
+## Welcome to SabreSoftware, Your Agile Software House
+
+We're not just a software development company; we're your partners in innovation. With our headquarters nestled in the heart of Kitchener, Ontario, Canada, we've spread our wings far and wide, assembling a diverse team of remote collaborators from every corner of the globe. Our digital nomads are united by a common passion for creating cutting-edge software solutions that empower businesses and transform ideas into reality.
 
 ## A Global Footprint, a Local Heart
 
